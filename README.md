@@ -1,4 +1,4 @@
-# 🌍 KPK-Earthquake-ML
+# KPK-Earthquake-ML
 
 **Machine Learning–Based Seismicity Analysis of Khyber Pakhtunkhwa, Pakistan**
 *Spatiotemporal Patterns, Gutenberg–Richter Statistics, and Seismic Hazard Implications*
@@ -9,9 +9,9 @@
 [![Journal: Natural Hazards](https://img.shields.io/badge/Journal-Natural%20Hazards%20(under%20review)-red)](https://link.springer.com/journal/11069)
 [![DOI](https://img.shields.io/badge/DOI-pending-lightgrey)](#)
 
-> **Authors:** Akbar Ali, Rongyi Qian, Saleem Khan, Muhammad Bilal Hussain
-> **Affiliation:** China University of Geosciences, Beijing (CUGB)
-> **Status:** Under review — *Natural Hazards* (Springer, Q1)
+> **Authors:** Akbar Ali, Rongyi Qian, Saleem Khan, Muhammad Bilal Hussain, Majid Khan
+> **Affiliation:** China University of Geosciences, Beijing (CUGB) and School of Resources and Safety Engineering, University of Science and Technology Beijing, 100083, Beijing, China
+
 
 ---
 
@@ -240,24 +240,6 @@ Khyber Pakhtunkhwa (KPK), Pakistan — situated at the convergence of the **Indi
 - **Longitude:** 69.01°E – 74.88°E
 - **Key structures:** Main Mantle Thrust (MMT), Main Boundary Thrust (MBT), Main Frontal Thrust (MFT), Karakoram Fault, Hindu Kush deep seismic zone (depths 70–297 km)
 
----
-
-## 📝 Citation
-
-If you use this code or dataset in your research, please cite:
-
-```bibtex
-@article{ali2026kpk,
-  title     = {Machine Learning--Based Seismicity Analysis of Khyber Pakhtunkhwa,
-               Pakistan: Spatiotemporal Patterns, Gutenberg--Richter Statistics,
-               and Seismic Hazard Implications},
-  author    = {Ali, Akbar and Qian, Rongyi and Khan, Saleem and Hussain, Muhammad Bilal},
-  journal   = {Natural Hazards},
-  year      = {2026},
-  note      = {Under review},
-  doi       = {pending}
-}
-```
 
 ---
 
@@ -273,10 +255,11 @@ You are free to use, modify, and distribute this code for academic and research 
 
 | Author | Role | Email |
 |---|---|---|
-| **Akbar Ali** | Lead researcher, code, analysis | sk1422916@gmail.com / harry@email.cugb.edu.cn |
-| **Prof. Rongyi Qian** | Corresponding author / supervisor | rongyiqian@cugb.edu.cn |
-| **Saleem Khan** | Tectonic mapping (Fig. 1) | skhan@geo.qau.edu.pk |
+| **Akbar Ali** | Corresponding author /Lead researcher, code, analysis | sk1422916@gmail.com / harry@email.cugb.edu.cn |
+| **Prof. Rongyi Qian** |  supervisor | rongyiqian@cugb.edu.cn |
+| **Saleem Khan** | Co-author | skhan@geo.qau.edu.pk |
 | **Muhammad Bilal Hussain** | Co-author | bilalh031@gmail.com |
+| **Majid Khan** | Co-author | majid@ustb.edu.cn |
 
 **Department of Geophysics and Information Technology**
 China University of Geosciences, Beijing (CUGB), 100083, China
