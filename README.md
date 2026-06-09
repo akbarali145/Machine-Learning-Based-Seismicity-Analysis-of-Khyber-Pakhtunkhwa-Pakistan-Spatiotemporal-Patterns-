@@ -37,10 +37,6 @@ KPK-Earthquake-ML/
 ├── 📁 data/
 │   └── kpk_earthquake_data.xlsx      # Raw earthquake catalogue (493 events)
 │
-├── 📁 outputs/
-│   ├── 📁 figures/                   # 25 publication-quality PDF figures (1200 DPI)
-│   └── 📁 csv/                       # 16 CSV result files
-│
 ├── 📁 notebooks/
 │   └── KPK_Earthquake_ML.ipynb       # Jupyter/Colab notebook version
 │
