@@ -6,9 +6,6 @@
 [![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python)](https://www.python.org/)
 [![Google Colab](https://img.shields.io/badge/Run%20in-Google%20Colab-orange?logo=googlecolab)](https://colab.research.google.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
-[![Journal: Natural Hazards](https://img.shields.io/badge/Journal-Natural%20Hazards%20(under%20review)-red)](https://link.springer.com/journal/11069)
-[![DOI](https://img.shields.io/badge/DOI-pending-lightgrey)](#)
-
 > **Authors:** Akbar Ali, Rongyi Qian, Saleem Khan, Muhammad Bilal Hussain, Majid Khan
 > **Affiliation:** China University of Geosciences, Beijing (CUGB) and School of Resources and Safety Engineering, University of Science and Technology Beijing, 100083, Beijing, China
 
